@@ -1,6 +1,6 @@
 # Privacy Policy — Repex
 
-**Last updated: 3 November 2026**
+**Last updated: 22 December 2026**
 
 Repex is an iOS app for tracking strength training, made by Ryan Bleecke ("I", "me"), an individual developer based in France.
 
@@ -16,6 +16,7 @@ This policy explains what data Repex handles, where it goes, and what your right
 - If you sign in, your data is backed up to a private database so you can recover it if you lose or change your phone. Only you can read it.
 - Repex's AI features — Coach, reading a plan you import, and finding versions of an exercise for your gym's kit — use **Anthropic's Claude**. Nothing is sent to Anthropic until you say yes on a screen in the app that names it and lists what is shared. Your name, email, profile photo, body measurements and the heart rate or power you log are never sent, and neither is anything from Apple Health.
 - **Apple Health is optional** and off until you switch it on. Health data is used only inside Repex and in your own backup; it is never sent to the AI provider, never used for advertising, and never sold.
+- **Friends is optional.** If you join, the friends you invite see a short summary of your training: workouts, sets and the muscles worked. They never see your weights, your exercises, your body or anything from Apple Health.
 - There is no advertising, no analytics, no tracking, and no selling of data to anyone. Ever.
 
 ---
@@ -124,13 +125,36 @@ Note that a shared split contains the exercise names and structure of that split
 
 ---
 
+## 6a. Friends (optional)
+
+Friends lets you see a few people's training weeks, and lets them see yours. It is off until you join, and Repex works the same without it. Joining needs the sign-in described in Section 2.
+
+**How you connect.** Only through an invite link that you or a friend shares. There is no search, no feed, no messages and no public profile. Anyone holding your invite link sees your display name before they accept. You can reset the link at any time.
+
+**What your friends see:**
+- The display name you choose for Friends
+- For each of the last 14 days: how many workouts and sets you did, and how many personal records (PRs) you set
+- How many weeks in a row you have trained, and how many days a week your current plan has
+- Your last workout: its name (for example "Push A"), how long it took, how many sets it had, and which muscle groups it worked, shown as a body map
+- High fives you give them, and the challenges you set each other: workouts or sets over 7 days
+
+**What your friends never see:** your weights or reps, exercise names, body weight or measurements, photos, your gym, your email, anything from Apple Health, or anything Coach says.
+
+**Block and report.** Blocking someone ends the friendship and stops them reaching you again, including through your invite link. If you report someone, I receive their display name, your reason (if you give one) and who sent the report, so I can deal with it.
+
+**Leaving.** You → Friends → ••• → Leave removes your display name, your summary, your invite link, your friendships, your challenges and your high fives from the database at once. Blocks and reports you made are kept so a block keeps working; they are deleted with your account (Section 8).
+
+**Why.** To provide the feature you joined (contract). The summary is stored in the same EU database as your backup (Supabase, Ireland).
+
+---
+
 ## 7. What Repex does not do
 
 - No advertising, ad networks, or ad identifiers
 - No analytics, crash reporting, or usage telemetry
 - No location tracking
 - No Apple Health data sent to the AI provider or anyone else, and none used for advertising or marketing
-- No selling, renting, or sharing of your data with third parties for their own purposes
+- No selling, renting, or sharing of your data with third parties for their own purposes (the Friends summary goes only to the friends you choose)
 - No profiling for marketing
 
 ---
@@ -140,6 +164,8 @@ Note that a shared split contains the exercise names and structure of that split
 Data on your device stays there until you delete it or delete the app.
 
 Data in the cloud is kept while your account exists. You can delete your account and everything stored with it from the app: **You → Backup & help → Back up & sync → Delete account**. This removes your cloud data, including Coach feedback, at once. If you signed in with Apple, Repex also revokes its access to your Apple ID. You can also ask by emailing **repexadmin@gmail.com**, and I will action it within 30 days.
+
+Friends data is deleted when you leave Friends, and everything Friends holds about you, including blocks and reports, is deleted with your account.
 
 Coach feedback records are retained for the purpose of improving Coach and are deleted along with your account if you request deletion.
 
