@@ -16,7 +16,7 @@ This policy explains what data Repex handles, where it goes, and what your right
 - If you sign in, your data is backed up to a private database so you can recover it if you lose or change your phone. Only you can read it.
 - Repex's AI features — Coach, reading a plan you import, and finding versions of an exercise for your gym's kit — use **Anthropic's Claude**. Nothing is sent to Anthropic until you say yes on a screen in the app that names it and lists what is shared. Your name, email, profile photo, body measurements and the heart rate or power you log are never sent, and neither is anything from Apple Health.
 - **Apple Health is optional** and off until you switch it on. Health data is used only inside Repex and in your own backup; it is never sent to the AI provider, never used for advertising, and never sold.
-- **Friends is optional.** If you join, the friends you invite see a short summary of your training: workouts, sets and the muscles worked. They never see your weights, your exercises, your body or anything from Apple Health.
+- **Friends is optional.** If you join, the friends you invite see a short summary of your training: workouts, sets and the muscles worked. They see your weights and exercises only if you switch on "Show my lifts to friends". They never see your body or anything from Apple Health.
 - There is no advertising, no analytics, no tracking, and no selling of data to anyone. Ever.
 
 ---
@@ -135,14 +135,17 @@ Friends lets you see a few people's training weeks, and lets them see yours. It 
 - The display name you choose for Friends
 - For each of the last 14 days: how many workouts and sets you did, and how many personal records (PRs) you set
 - How many weeks in a row you have trained, and how many days a week your current plan has
+- Your totals for this week, the last 30 days, 3 months, year and all time: workouts, sets, PRs and minutes trained, and the date of your first workout
 - Your last workout: its name (for example "Push A"), how long it took, how many sets it had, and which muscle groups it worked, shown as a body map
-- High fives you give them, and the challenges you set each other: workouts or sets over 7 days
+- High fives you give them, and any challenges you set each other
 
-**What your friends never see:** your weights or reps, exercise names, body weight or measurements, photos, your gym, your email, anything from Apple Health, or anything Coach says.
+**Your lifts, only if you switch them on.** "Show my lifts to friends" is off until you turn it on. While it is on, your friends also see: up to 20 of your most-trained exercises, each with your best set, your estimated one-rep max, how it changed over 13 weeks, how often you trained it and when you last trained it and set a PR; every set of your last workout (weight and reps); your sets per muscle group this week and last; and the total weight you lifted in each period above. Turn it off and this is removed from the database.
+
+**What your friends never see:** body weight or measurements, photos, your gym, your notes, your email, anything from Apple Health, or anything Coach says. Without the lifts switch, they never see weights, reps or exercise names either.
 
 **Block and report.** Blocking someone ends the friendship and stops them reaching you again, including through your invite link. If you report someone, I receive their display name, your reason (if you give one) and who sent the report, so I can deal with it.
 
-**Leaving.** You → Friends → ••• → Leave removes your display name, your summary, your invite link, your friendships, your challenges and your high fives from the database at once. Blocks and reports you made are kept so a block keeps working; they are deleted with your account (Section 8).
+**Leaving.** You → Friends → ••• → Leave removes your display name, your summary, your invite link, your friendships, your challenges and your high fives from the database at once. Your lift sharing goes too. Blocks and reports you made are kept so a block keeps working; they are deleted with your account (Section 8).
 
 **Why.** To provide the feature you joined (contract). The summary is stored in the same EU database as your backup (Supabase, Ireland).
 
@@ -151,7 +154,7 @@ Friends lets you see a few people's training weeks, and lets them see yours. It 
 ## 7. What Repex does not do
 
 - No advertising, ad networks, or ad identifiers
-- No analytics, crash reporting, or usage telemetry
+- No analytics tools, crash reporting or usage tracking. The only feedback used to judge a feature is the Coach ✓ / ✕ you choose to give (Section 5)
 - No location tracking
 - No Apple Health data sent to the AI provider or anyone else, and none used for advertising or marketing
 - No selling, renting, or sharing of your data with third parties for their own purposes (the Friends summary goes only to the friends you choose)
